@@ -1,0 +1,4 @@
+# CRT Visual C++ liée statiquement : les exécutables ne dépendent plus de
+# VCRUNTIME140.dll, absent de Windows RE (clé Backorium Live).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

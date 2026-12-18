@@ -1,0 +1,64 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Guide de Copro Audit Intelligence</title><style>
+@page{size:A4;margin:16mm 17mm}body{font:10.5pt/1.5 "Segoe UI",sans-serif;color:#16244a;max-width:820px;margin:auto}
+h1{font-size:25pt;line-height:1.15;margin:0 0 6px}h2{font-size:15pt;margin:24px 0 6px;break-after:avoid}p,li{margin:5px 0}img{width:100%;border-radius:10px;border:1px solid #d5dcee;margin:8px 0;break-inside:avoid}
+table{break-inside:avoid;border-collapse:collapse;width:100%;margin:8px 0}td,th{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid #d5dcee}th{font-weight:650}tr{break-inside:avoid}.note{background:#fff3d1;border-radius:10px;padding:10px 14px;break-inside:avoid}</style></head><body>
+<h1>Guide de Copro Audit Intelligence</h1><p>Contrôler les comptes tenus par votre syndic, du premier document au rapport final.</p>
+<div class="note"><b>Une anomalie est un point à vérifier, pas une faute prouvée.</b> L'application compare des documents. Elle peut se tromper, surtout si un document manque. Demandez toujours une explication au syndic avant de conclure.</div>
+
+<h2>1. Installer et découvrir</h2>
+<p>Lancez <b>Copro-Audit-Installation-1.2.0.exe</b>. Aucun droit d'administrateur n'est demandé. L'installeur n'est pas signé : Windows peut afficher « Windows a protégé votre ordinateur ». Cliquez alors sur « Informations complémentaires », puis « Exécuter quand même ».</p>
+<p>Au premier lancement, <b>Visiter un exemple</b> ouvre un immeuble fictif de quatre exercices, avec ses factures et des anomalies volontaires. C'est le meilleur moyen de faire le tour.</p>
+<img src="images/accueil.png" alt="Page d'accueil">
+<p>Chaque fenêtre de l'immeuble est un poste de charges, chaque boutique un domaine de contrôle. Bleu : rien à signaler. Jaune : à vérifier. Rouge : important. Cliquez pour voir le détail. L'ascenseur monte à mesure que votre audit avance.</p>
+
+<h2>2. Déposer les documents</h2>
+<p>Page <b>Documents</b>, glissez vos fichiers. Vous pouvez en déposer plusieurs à la fois, sur plusieurs années.</p>
+<table><tr><th>Document</th><th>Ce qu'il permet</th></tr>
+<tr><td>Grand livre (ou relevé des dépenses)</td><td>Presque tous les contrôles. C'est le document à obtenir en premier.</td></tr>
+<tr><td>Relevés de banque</td><td>Retrouver chaque paiement, repérer les sorties d'argent absentes des comptes.</td></tr>
+<tr><td>Budget voté</td><td>Mesurer les dépassements.</td></tr>
+<tr><td>Liste des copropriétaires</td><td>Vérifier les tantièmes, les appels et les impayés.</td></tr>
+<tr><td>Balance générale</td><td>Vérifier que le grand livre est complet.</td></tr>
+<tr><td>Factures et contrats</td><td>Comparer la pièce à l'écriture : montant, numéro, SIRET, IBAN.</td></tr></table>
+<p>Formats : PDF, scans et photos (JPG, PNG, WebP, BMP), Excel .xlsx et .xls, CSV, OFX, QIF.</p>
+<img src="images/import.png" alt="Vérification d'un tableau avant import">
+<p>Avant d'importer un tableau, vérifiez le rôle de chaque colonne. <b>Répartir selon les dates</b> range les lignes dans le bon exercice et crée ceux qui manquent. Reprendre deux fois le même fichier n'ajoute pas de doublon.</p>
+<p>Sur un scan, les cases douteuses sont surlignées. Comparez les montants avec l'original : une lecture d'image peut se tromper, et l'écriture manuscrite n'est pas lue.</p>
+<p>Vous découvrez l'erreur après l'import ? Sur la fiche de l'anomalie, cliquez sur <b>Mal lu ?</b> en face de la ligne et recopiez ce qui est écrit sur le document. La ligne est rectifiée partout, et les contrôles sont refaits. Vous pouvez revenir à la lecture d'origine.</p>
+<p>Complétez ensuite la page <b>Réglages</b> : nom du syndic, forfait annuel, seuils votés, total des tantièmes. Puis répondez aux questions de la page <b>Contrôles</b>.</p>
+
+<h2>3. Mener l'enquête</h2>
+<img src="images/anomalies.png" alt="Page Anomalies">
+<p>Chaque anomalie donne un montant en jeu, une explication, ce qu'il faut vérifier, les documents et la loi. Deux indications aident à la juger :</p>
+<ul><li><b>La certitude</b> : doublon confirmé, anomalie probable, ou simple point à vérifier.</li><li><b>La confiance</b>, en pourcentage : le poids des indices réunis. C'est une estimation de l'application.</li></ul>
+<p>Choisissez un suivi (demandé au syndic, justifiée, corrigée, confirmée) et ajoutez vos commentaires. Le bouton <b>Annuler</b> revient sur la dernière action.</p>
+<p><b>Ctrl + K</b> cherche partout : fournisseur, montant, ou mot lu dans une facture.</p>
+
+<h2>4. Rapprocher la banque</h2>
+<img src="images/banque.png" alt="Page Banque">
+<p>Les opérations sont classées en trois groupes : rapprochées, non rapprochées, montants différents. Les rapprochements sont proposés : à vous de les valider ou de les séparer. Pour relier deux lignes à la main, cochez-en une de chaque côté.</p>
+
+<h2>5. Comparer les années et les fournisseurs</h2>
+<img src="images/annees.png" alt="Page Années">
+<p>La page <b>Années</b> affiche 3, 5 ou 10 exercices côte à côte.</p>
+<p><b>Comparer et corriger</b> analyse les exercices que vous cochez, deux ou plus. Chacun est comparé au précédent : hausses, fournisseurs arrivés ou partis, factures comptées deux fois, anomalies qui se répètent.</p>
+<img src="images/corrections.png" alt="Corrections proposées entre plusieurs exercices">
+<p>Pour corriger une écriture, ouvrez un écart ou un poste et cliquez sur <b>Corriger</b>. Vous pouvez la rattacher à un autre exercice, changer son compte ou son montant, ou ne plus la compter. L'application propose aussi des corrections : vérifiez-les avant de les appliquer.</p>
+<div class="note"><b>Une correction ne modifie jamais les comptes du syndic.</b> Elle change seulement les montants de « Comparer et corriger ». Seul le choix « Erreur de lecture du document » agit partout : il sert quand l'application a mal lu, pas quand le syndic s'est trompé. Les anomalies, l'indice et les courriers restent fondés sur les chiffres du syndic. Le rapport et le classeur Excel listent vos corrections.</div>
+<p>La page <b>Fournisseurs</b> réunit ce que chacun a facturé, l'évolution de ses prix, son SIRET, ses comptes bancaires et ses contrats.</p>
+
+<h2>6. Lire l'indice du syndic</h2>
+<img src="images/indice.png" alt="Page Indice du syndic">
+<p>L'indice de performance et de transparence est noté sur 100 : fiabilité comptable 25, transparence des dépenses 20, rapprochement bancaire 15, coûts et budgets 15, fournisseurs 10, copropriétaires 10, justificatifs 5. Il monte quand le syndic justifie ses comptes. Aucune note n'est donnée si trop peu de contrôles ont pu être faits.</p>
+<p>Ce barème est propre à l'application, ce n'est pas une norme officielle. La satisfaction des habitants se mesure à part, page <b>Avis des habitants</b>, et ne change jamais l'indice.</p>
+
+<h2>7. Conclure</h2>
+<p>La page <b>Rapport</b> produit le rapport d'audit en PDF, un classeur Excel, le courrier au syndic et la relance. L'application n'envoie rien : après votre envoi, cliquez sur « C'est envoyé » pour dater les demandes. La relance se débloque après un mois sans réponse.</p>
+
+<h2>8. Vos données</h2>
+<ul><li>Tout reste sur votre ordinateur, dans <b>%APPDATA%\fr.coproaudit.intelligence</b>. Rien n'est envoyé sur Internet. Seuls les liens que vous cliquez (Légifrance, annuaire des entreprises) ouvrent votre navigateur.</li>
+<li>Vos documents d'origine ne sont jamais modifiés : l'application travaille sur une copie.</li>
+<li>Une copie de vos analyses est faite chaque jour. Elle ne contient pas les documents.</li>
+<li><b>Réglages, Sauvegarder</b> crée un fichier .copro complet, à garder ailleurs que sur cet ordinateur.</li>
+<li>Ni la base ni la sauvegarde ne sont chiffrées. Elles contiennent des noms et des coordonnées bancaires : protégez votre session Windows et ne partagez pas ces fichiers.</li></ul>
+</body></html>
