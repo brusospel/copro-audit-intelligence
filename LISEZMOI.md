@@ -20,7 +20,7 @@ Le script lance les tests, puis crée `installeur\Copro-Audit-Installation-VERSI
 
 Le `.dmg` (Mac Apple et Mac Intel) se fabrique sur GitHub : onglet Actions, « Version macOS », Run workflow. Le fichier est ensuite dans les artefacts du résultat. Sur un Mac, `npm run tauri build -- --target universal-apple-darwin --bundles dmg` donne le même résultat.
 
-L'application n'est pas signée par Apple : au premier lancement, clic droit sur l'application, Ouvrir, puis Ouvrir. Le PDF du rapport demande Google Chrome, Microsoft Edge ou Brave sur le Mac.
+L'application n'est pas signée par Apple (cela demande un compte développeur payant, facultatif ici). Au premier lancement : clic droit sur l'application, Ouvrir, puis Ouvrir. Si macOS refuse encore, ouvrez Réglages Système, Confidentialité et sécurité, et cliquez sur « Ouvrir quand même » en bas de la page. Le PDF du rapport demande Google Chrome, Microsoft Edge ou Brave sur le Mac.
 
 ## Où se trouve quoi
 
